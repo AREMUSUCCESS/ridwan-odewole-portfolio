@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIDWAN OLUWADAMILARE ODEWOLE | Security, Intelligence & Strategic Studies Portfolio</title>
+  <meta name="description" content="Academic and research portfolio of Ridwan Oluwadamilare Odewole — Political Science Researcher & Strategic Studies Intern (NIIA), supporting IMSISS admission and scholarship review." />
+
+  <!-- Google Fonts: Source Serif 4 (Editorial Headings) & Inter (Clean UI/Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oxford: '#0F172A',
+            canvas: '#F8FAFC',
+            burgundy: '#881337',
+            steel: '#1D4ED8',
+            slatebody: '#475569',
+            borderline: '#E2E8F0',
+          },
+          fontFamily: {
+            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle scroll reveal transition */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Certificate modal zoom transition */
+    .cert-zoom-target {
+      transition: transform 0.25s ease;
+      transform-origin: center center;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+
+<body class="bg-canvas text-slatebody font-sans antialiased selection:bg-burgundy/15 selection:text-oxford">
+
+  <!-- =====================================================================
+       1. STICKY HEADER & NAVIGATION
+  ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-borderline">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
+        <!-- Brand Identity -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-oxford text-white font-serif font-bold text-sm tracking-wider shadow-sm group-hover:bg-burgundy transition-colors">
+            RO
+          </span>
+          <div class="leading-tight">
+            <span class="block font-serif font-bold text-oxford text-xs sm:text-sm md:text-base tracking-wider uppercase">
+              RIDWAN OLUWADAMILARE ODEWOLE
+            </span>
+            <span class="hidden sm:block text-[11px] text-slate-500 tracking-wide uppercase">
+              Security, Intelligence &amp; Strategic Studies
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#trajectory" class="hover:text-oxford transition-colors">Trajectory</a>
+          <a href="#research" class="hover:text-oxford transition-colors">Research</a>
+          <a href="#certificates" class="hover:text-oxford transition-colors">Certificates</a>
+          <a href="#conferences" class="hover:text-oxford transition-colors">Conferences &amp; Skills</a>
+          <a href="#contact" class="hover:text-oxford transition-colors">Contact</a>
+          <a href="assets/cv/Ridwan_Odewole_CV.pdf" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-oxford text-white text-xs font-semibold tracking-wide uppercase hover:bg-burgundy transition-colors shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            Download CV
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg border border-borderline text-oxford hover:bg-slate-100 transition-colors">
+          <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-borderline bg-white shadow-lg">
+      <div class="px-4 py-4 space-y-2 text-sm font-medium">
+        <a href="#trajectory" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 hover:text-oxford">Trajectory</a>
+        <a href="#research" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 hover:text-oxford">Research</a>
+        <a href="#certificates" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 hover:text-oxford">Certificates</a>
+        <a href="#conferences" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 hover:text-oxford">Conferences &amp; Skills</a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 hover:text-oxford">Contact</a>
+        <div class="pt-2 border-t border-borderline">
+          <a href="assets/cv/Ridwan_Odewole_CV.pdf" target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg bg-oxford text-white text-xs font-semibold tracking-wide uppercase hover:bg-burgundy transition-colors">
+            Download CV (PDF)
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================================================================
+         2. HERO / EXECUTIVE DOSSIER SECTION
+    ==================================================================== -->
+    <section class="relative bg-white border-b border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: Executive Positioning -->
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-burgundy/10 border border-burgundy/20 text-burgundy text-xs font-semibold tracking-wide uppercase">
+              <span class="w-2 h-2 rounded-full bg-burgundy"></span>
+              IMSISS Applicant Dossier &bull; Security, Intelligence &amp; Strategic Studies
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-oxford tracking-tight leading-tight">
+                RIDWAN OLUWADAMILARE ODEWOLE
+              </h1>
+              <p class="text-base sm:text-lg font-medium text-steel">
+                Political Science Researcher &nbsp;|&nbsp; Strategic Studies Intern, Nigerian Institute of International Affairs (NIIA)
+              </p>
+            </div>
+
+            <p class="text-base sm:text-lg text-slatebody leading-relaxed max-w-2xl">
+              Political Science graduate (Top 5% of cohort, LASU) investigating how institutional design and empirical data shape national security outcomes. My research and policy work focus on <strong class="font-semibold text-oxford">inter-agency counterterrorism coordination</strong> and <strong class="font-semibold text-oxford">intelligence-led security sector reform in Nigeria</strong>, integrating comparative institutional analysis with quantitative conflict modeling.
+            </p>
+
+            <!-- Primary Actions -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#certificates"
+                 class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-oxford text-white text-sm font-semibold hover:bg-burgundy transition-colors shadow-sm">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                Inspect Certificates (11)
+              </a>
+              <a href="#research"
+                 class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-white border border-slate-300 text-oxford text-sm font-semibold hover:border-oxford hover:bg-slate-50 transition-colors">
+                Read Working Papers
+              </a>
+              <a href="assets/cv/Ridwan_Odewole_CV.pdf" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-3 rounded-lg text-steel text-sm font-semibold hover:bg-steel/5 transition-colors">
+                Download CV (PDF) &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Formal Portrait with Graceful Monogram Fallback -->
+          <div class="lg:col-span-4 flex justify-center lg:justify-end">
+            <div class="relative w-60 sm:w-68 md:w-72">
+              <div class="aspect-[4/5] w-full rounded-xl overflow-hidden border border-borderline bg-oxford shadow-md relative flex items-center justify-center">
+                <!-- Real Headshot Image (auto-hides on error so monogram crest shows cleanly) -->
+                <img
+                  id="headshotImg"
+                  src="assets/images/headshot.jpg"
+                  alt="Formal portrait of Ridwan Oluwadamilare Odewole"
+                  class="w-full h-full object-cover object-top"
+                  onerror="this.style.display='none'; document.getElementById('headshotFallback').classList.remove('hidden');"
+                />
+                <!-- Fallback Academic Monogram Crest -->
+                <div id="headshotFallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-oxford to-slate-900 text-white">
+                  <div class="w-24 h-24 rounded-full border-2 border-white/25 bg-white/5 flex items-center justify-center mb-4">
+                    <span class="font-serif font-bold text-3xl tracking-widest text-white">RO</span>
+                  </div>
+                  <p class="font-serif text-sm font-semibold tracking-wider uppercase text-white/95">
+                    Ridwan O. Odewole
+                  </p>
+                  <p class="text-xs text-slate-300 mt-1">
+                    Lagos, Nigeria
+                  </p>
+                  <span class="mt-4 inline-block px-2.5 py-1 rounded bg-white/10 text-[10px] uppercase tracking-widest text-slate-300">
+                    Portrait: assets/images/headshot.jpg
+                  </span>
+                </div>
+              </div>
+              <!-- Subtle institutional caption bar -->
+              <div class="mt-3 flex items-center justify-between px-1 text-xs text-slate-500">
+                <span class="font-medium text-oxford">Lagos, Nigeria</span>
+                <span>EQF Level 6 &bull; B.Sc.</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 4-Column Institutional Evidence Strip -->
+        <div class="mt-12 pt-8 border-t border-borderline grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <p class="font-serif font-bold text-xl text-oxford">4.15 / 5.0 (Top 5%)</p>
+            <p class="text-xs text-slate-600 mt-1">B.Sc. Political Science, LASU (EQF Level 6)</p>
+          </div>
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <p class="font-serif font-bold text-xl text-oxford">5 / 5 Grade (A)</p>
+            <p class="text-xs text-slate-600 mt-1">Comparative Policing &amp; SSR Thesis</p>
+          </div>
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <p class="font-serif font-bold text-xl text-oxford">2 Working Papers</p>
+            <p class="text-xs text-slate-600 mt-1">Quantitative Conflict &amp; Policing (Zenodo / SSRN)</p>
+          </div>
+          <div class="p-4 rounded-xl bg-canvas border border-borderline">
+            <p class="font-serif font-bold text-xl text-oxford">NIIA Strategic Studies</p>
+            <p class="text-xs text-slate-600 mt-1">Early-Warning &amp; Counterterrorism Research</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. DEVELOPMENTAL TRAJECTORY (ABOUT & INTERACTIVE TIMELINE)
+    ==================================================================== -->
+    <section id="trajectory" class="py-16 sm:py-20 border-b border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-3xl mb-12 reveal">
+          <p class="text-xs font-semibold tracking-widest uppercase text-burgundy mb-2">
+            Section 01 &bull; Developmental Trajectory
+          </p>
+          <h2 class="font-serif font-bold text-2xl sm:text-3xl text-oxford">
+            Intellectual Trajectory &amp; Rationale for IMSISS
+          </h2>
+          <p class="mt-4 text-slatebody leading-relaxed">
+            My progression toward the International Master in Security, Intelligence and Strategic Studies (IMSISS) reflects a deliberate convergence of institutional political analysis, quantitative data methods, and applied strategic research. Beginning with comparative policing research and democratic student governance at Lagos State University, I expanded into international academic research coordination with the Nigeria Africa-China Research Group (NiACReG), formal data analytics and data science training, and rigorous compliance work during national service. Today, as a Strategic Studies Intern at the Nigerian Institute of International Affairs (NIIA), I examine early-warning indicators of ransom-financed terrorism and transnational insurgent expansion—grounding my ambition to specialize in inter-agency counterterrorism coordination and intelligence-led security sector reform.
+          </p>
+        </div>
+
+        <!-- Vertical Chronological Timeline (2020–2026) -->
+        <div class="relative border-l-2 border-slate-200 ml-3 sm:ml-4 space-y-8">
+
+          <!-- Timeline Item 1: NIIA -->
+          <article class="relative pl-8 sm:pl-10 reveal">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-burgundy ring-4 ring-canvas"></span>
+            <div class="bg-white rounded-xl border border-borderline p-6 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-burgundy/10 text-burgundy text-xs font-semibold">
+                  06/2026 – Present
+                </span>
+                <span class="text-xs font-medium text-slate-500 uppercase tracking-wide">Strategic Research &amp; Policy</span>
+              </div>
+              <h3 class="font-serif font-bold text-lg sm:text-xl text-oxford">
+                Administrative &amp; Research Intern — Strategic Studies Division
+              </h3>
+              <p class="text-sm font-medium text-steel mt-0.5">
+                Nigerian Institute of International Affairs (NIIA) &bull; Lagos, Nigeria
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slatebody list-disc list-outside ml-4">
+                <li>Conducting literature reviews and early-warning data analyses on ransom-financed terrorism and JNIM's expansion toward north-western Nigeria, contributing research inputs to <strong>5+ papers, reports, and policy documents</strong>.</li>
+                <li>Supporting the preparation and institutional coordination of <strong>10+ conferences and policy dialogues</strong>, including participant registration for hundreds of attendees.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 2: NiACReG -->
+          <article class="relative pl-8 sm:pl-10 reveal">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-oxford ring-4 ring-canvas"></span>
+            <div class="bg-white rounded-xl border border-borderline p-6 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-slate-100 text-oxford text-xs font-semibold">
+                  10/2023 – Present
+                </span>
+                <span class="text-xs font-medium text-slate-500 uppercase tracking-wide">Research &amp; Operations (Hybrid)</span>
+              </div>
+              <h3 class="font-serif font-bold text-lg sm:text-xl text-oxford">
+                Research Assistant &amp; Logistics Lead
+              </h3>
+              <p class="text-sm font-medium text-steel mt-0.5">
+                Nigeria Africa-China Research Group (NiACReG) &bull; Nigeria
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slatebody list-disc list-outside ml-4">
+                <li>Contributed to <strong>6 research projects</strong> on Africa–Nigeria–China relations through data collection, preliminary analysis, literature review, and principal investigator coordination.</li>
+                <li>Co-led logistics for the <strong>NiACReG 2024 Academic Conference</strong> (1,000+ attendees, 20+ international speakers), achieving <strong>90%+ participant satisfaction</strong> and designing a reusable executive logistics framework.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 3: Visa Processing Officer (NYSC) -->
+          <article class="relative pl-8 sm:pl-10 reveal">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-oxford ring-4 ring-canvas"></span>
+            <div class="bg-white rounded-xl border border-borderline p-6 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-slate-100 text-oxford text-xs font-semibold">
+                  06/2025 – 05/2026
+                </span>
+                <span class="text-xs font-medium text-slate-500 uppercase tracking-wide">National Service &amp; Compliance</span>
+              </div>
+              <h3 class="font-serif font-bold text-lg sm:text-xl text-oxford">
+                Visa Processing Officer (NYSC)
+              </h3>
+              <p class="text-sm font-medium text-steel mt-0.5">
+                Ama-Dove Nigeria Limited &bull; Lagos, Nigeria
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slatebody list-disc list-outside ml-4">
+                <li>Verified and audited study visa documentation for <strong>25+ clients with a near-zero error rate</strong>, ensuring full regulatory accuracy, completeness, and compliance with international application standards.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 4: Undergraduate Research Assistant -->
+          <article class="relative pl-8 sm:pl-10 reveal">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-oxford ring-4 ring-canvas"></span>
+            <div class="bg-white rounded-xl border border-borderline p-6 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-slate-100 text-oxford text-xs font-semibold">
+                  10/2022 – 07/2024
+                </span>
+                <span class="text-xs font-medium text-slate-500 uppercase tracking-wide">Academic Research Support</span>
+              </div>
+              <h3 class="font-serif font-bold text-lg sm:text-xl text-oxford">
+                Undergraduate Research &amp; Administrative Assistant
+              </h3>
+              <p class="text-sm font-medium text-steel mt-0.5">
+                Department of Political Science, Lagos State University &bull; Lagos, Nigeria
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slatebody list-disc list-outside ml-4">
+                <li>Assisted academic faculty in drafting research proposals, reviewing literature, analyzing project datasets, and reporting findings across <strong>20+ departmental research projects and academic events</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 5: B.Sc. Political Science -->
+          <article class="relative pl-8 sm:pl-10 reveal">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-steel ring-4 ring-canvas"></span>
+            <div class="bg-white rounded-xl border border-borderline p-6 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-steel/10 text-steel text-xs font-semibold">
+                  08/2020 – 10/2024
+                </span>
+                <span class="text-xs font-medium text-slate-500 uppercase tracking-wide">Higher Education &bull; EQF Level 6</span>
+              </div>
+              <h3 class="font-serif font-bold text-lg sm:text-xl text-oxford">
+                Bachelor of Science (B.Sc.) in Political Science
+              </h3>
+              <p class="text-sm font-medium text-steel mt-0.5">
+                Lagos State University (LASU) &bull; Final Grade: 4.15 / 5.0 (Second Class Upper, Top 5% Cohort)
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slatebody list-disc list-outside ml-4">
+                <li><strong>Distinctions (A):</strong> Security-Related Undergraduate Project (5/5) and Politics &amp; Law in Africa.</li>
+                <li><strong>Core Analytical Coursework (B):</strong> Theories of International Relations, Military &amp; Politics in Nigeria, Research Methodology, and Political Data Analysis.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Timeline Item 6: Student Governance -->
+          <article class="relative pl-8 sm:pl-10 reveal">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-oxford ring-4 ring-canvas"></span>
+            <div class="bg-white rounded-xl border border-borderline p-6 shadow-sm hover:border-slate-300 transition-colors">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-slate-100 text-oxford text-xs font-semibold">
+                  09/2021 – 08/2024
+                </span>
+                <span class="text-xs font-medium text-slate-500 uppercase tracking-wide">Governance &amp; Civic Leadership</span>
+              </div>
+              <h3 class="font-serif font-bold text-lg sm:text-xl text-oxford">
+                Student Governance &amp; Democratic Leadership — NAPSS-LASU
+              </h3>
+              <p class="text-sm font-medium text-steel mt-0.5">
+                National Association of Political Science Students, Lagos State University
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slatebody list-disc list-outside ml-4">
+                <li><strong>34th Independent Electoral Council (IEC) Member (2023–2024):</strong> Managed electoral logistics to safeguard a free, fair, and transparent democratic transition.</li>
+                <li><strong>Honourable Member, 33rd Parliament (SLC, 2022–2023):</strong> Represented 200+ students in legislative reforms and student-centric policy drafting.</li>
+                <li><strong>32nd Welfare Director (SEC, 2021–2022):</strong> Negotiated faculty welfare resolutions advancing equitable access to academic resources for 200+ indigent students.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. RESEARCH & WORKING PAPERS
+    ==================================================================== -->
+    <section id="research" class="py-16 sm:py-20 bg-white border-b border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 reveal">
+          <p class="text-xs font-semibold tracking-widest uppercase text-burgundy mb-2">
+            Section 02 &bull; Research Output
+          </p>
+          <h2 class="font-serif font-bold text-2xl sm:text-3xl text-oxford">
+            Research, Working Papers &amp; Thesis
+          </h2>
+          <p class="mt-3 text-slatebody">
+            Empirical and institutional research examining subnational conflict exposure, policing accountability, and comparative security sector reform in Nigeria.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6">
+
+          <!-- Paper 1: Zenodo -->
+          <article class="reveal rounded-xl border border-borderline bg-canvas p-6 sm:p-8 hover:border-slate-300 transition-colors">
+            <div class="flex flex-wrap items-center gap-2.5 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-oxford text-white text-xs font-semibold uppercase tracking-wide">
+                Working Paper &bull; 2026
+              </span>
+              <span class="px-2.5 py-1 rounded-md bg-steel/10 text-steel text-xs font-semibold">
+                Zenodo Repository
+              </span>
+            </div>
+            <h3 class="font-serif font-bold text-xl sm:text-2xl text-oxford leading-snug">
+              Peripheral insecurity in Nigeria: Examining the relationship between conflict exposure, socioeconomic deprivation and settlement characteristics
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-slatebody leading-relaxed">
+              Exploratory quantitative analysis integrating conflict, poverty, settlement, household-security, and population datasets across Nigeria's 36 states and the FCT using correlation, regression, and sensitivity analysis.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Quantitative Analysis</span>
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Regression &amp; Sensitivity</span>
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Subnational Security</span>
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Python</span>
+            </div>
+            <div class="mt-6 pt-5 border-t border-borderline flex flex-wrap items-center gap-3">
+              <a href="https://doi.org/10.5281/zenodo.22981776" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-oxford text-white text-xs sm:text-sm font-semibold hover:bg-burgundy transition-colors">
+                Read Working Paper (DOI)
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+              <a href="https://zenodo.org/records/22980213" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-slate-300 text-oxford text-xs sm:text-sm font-semibold hover:border-oxford transition-colors">
+                View Computational Notebook
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Paper 2: SSRN -->
+          <article class="reveal rounded-xl border border-borderline bg-canvas p-6 sm:p-8 hover:border-slate-300 transition-colors">
+            <div class="flex flex-wrap items-center gap-2.5 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-oxford text-white text-xs font-semibold uppercase tracking-wide">
+                Working Paper &bull; 2026
+              </span>
+              <span class="px-2.5 py-1 rounded-md bg-steel/10 text-steel text-xs font-semibold">
+                SSRN
+              </span>
+            </div>
+            <h3 class="font-serif font-bold text-xl sm:text-2xl text-oxford leading-snug">
+              The Architecture of Predatory Policing: Institutional Failures and Technology-Driven Accountability in Nigeria
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-slatebody leading-relaxed">
+              Examines structural and institutional drivers of police misconduct in Nigeria and proposes technology-enabled mechanisms for civilian oversight, intelligence-led reform, and institutional accountability.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Security Sector Reform</span>
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Institutional Analysis</span>
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Policing Accountability</span>
+            </div>
+            <div class="mt-6 pt-5 border-t border-borderline flex flex-wrap items-center gap-3">
+              <a href="https://dx.doi.org/10.2139/ssrn.6659999" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-oxford text-white text-xs sm:text-sm font-semibold hover:bg-burgundy transition-colors">
+                Read Working Paper (SSRN)
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Paper 3: Undergraduate Thesis -->
+          <article class="reveal rounded-xl border border-borderline bg-canvas p-6 sm:p-8 hover:border-slate-300 transition-colors">
+            <div class="flex flex-wrap items-center gap-2.5 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-burgundy text-white text-xs font-semibold uppercase tracking-wide">
+                Undergraduate Thesis &bull; 2024
+              </span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-semibold">
+                Grade: 5/5 (A) &bull; Lagos State University
+              </span>
+            </div>
+            <h3 class="font-serif font-bold text-xl sm:text-2xl text-oxford leading-snug">
+              Policing Paradigms in a Fragmented State: A Global Comparative Study of Decentralized, Federal, and Mixed Systems to Inform Security Sector Reform in Nigeria
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-slatebody leading-relaxed">
+              Global comparative institutional assessment of decentralized, federal, and hybrid policing architectures designed to inform actionable security sector reform pathways for Nigeria.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Comparative Policing</span>
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Federalism &amp; Security</span>
+              <span class="px-2.5 py-1 rounded-md bg-white border border-borderline text-xs font-medium text-slate-600">Institutional Design</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. CERTIFICATES & PICTORIAL EVIDENCE VAULT
+    ==================================================================== -->
+    <section id="certificates" class="py-16 sm:py-20 border-b border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 reveal">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold tracking-widest uppercase text-burgundy mb-2">
+              Section 03 &bull; Pictorial Evidence Vault
+            </p>
+            <h2 class="font-serif font-bold text-2xl sm:text-3xl text-oxford">
+              Verified Certificates &amp; Credentials
+            </h2>
+            <p class="mt-3 text-slatebody text-sm sm:text-base">
+              Click any credential card below to inspect the full-resolution certificate, verification ID, and institutional details.
+            </p>
+          </div>
+
+          <!-- Filter Pills (rendered dynamically by JS for accurate counts) -->
+          <div id="certFilterBar" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter certificates by category">
+            <!-- Populated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Certificates Grid -->
+        <div id="certGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically from CERTIFICATES array -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CONFERENCES, MEMBERSHIPS & TECHNICAL TOOLKIT
+    ==================================================================== -->
+    <section id="conferences" class="py-16 sm:py-20 bg-white border-b border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 reveal">
+          <p class="text-xs font-semibold tracking-widest uppercase text-burgundy mb-2">
+            Section 04 &bull; Engagement &amp; Competencies
+          </p>
+          <h2 class="font-serif font-bold text-2xl sm:text-3xl text-oxford">
+            Conferences, Scholarly Networks &amp; Technical Toolkit
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+
+          <!-- Left Column (7 cols): Conferences, Workshops & Civic Engagement -->
+          <div class="lg:col-span-7 space-y-4 reveal">
+            <h3 class="font-serif font-bold text-lg text-oxford pb-2 border-b border-borderline">
+              Conferences, Workshops &amp; Civic Engagement
+            </h3>
+
+            <div class="space-y-3">
+              <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-burgundy uppercase">06/2026 &bull; NIIA, Victoria Island / Virtual</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-white border border-borderline text-slate-600">Registration &amp; Support</span>
+                </div>
+                <h4 class="font-serif font-semibold text-base text-oxford mt-1">
+                  Nuclear Weapons: From Instrumentis Belli to Causas Bellorum
+                </h4>
+                <p class="text-xs text-slatebody mt-1">
+                  Supported on-site and virtual participant registration for NIIA's strategic conference examining nuclear weapons as causes of war.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-burgundy uppercase">2026 &bull; Ifako-Ijaye, Lagos</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-white border border-borderline text-slate-600">Civic Security Outreach</span>
+                </div>
+                <h4 class="font-serif font-semibold text-base text-oxford mt-1">
+                  Anti-Crime Solidarity Walk (ECAPI, Nigerian Police Force &amp; NDLEA)
+                </h4>
+                <p class="text-xs text-slatebody mt-1">
+                  Collaborated directly with the Nigerian Police Force (NPF) and National Drug Law Enforcement Agency (NDLEA) on community anti-crime sensitization.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-burgundy uppercase">2025 &bull; Alliance Française de Lagos</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-white border border-borderline text-slate-600">Youth Delegate</span>
+                </div>
+                <h4 class="font-serif font-semibold text-base text-oxford mt-1">
+                  Peace &amp; Conflict Prevention Sensitization Conference (ECOWAS / TAAF / YACI)
+                </h4>
+                <p class="text-xs text-slatebody mt-1">
+                  Trained in interpersonal mediation, early-warning conflict detection, and multi-stakeholder policy dialogue.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-burgundy uppercase">05/2024 &bull; Lagos State University</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-white border border-borderline text-slate-600">Local Organising Committee</span>
+                </div>
+                <h4 class="font-serif font-semibold text-base text-oxford mt-1">
+                  Knowledge (Re)production and the Academe in Africa-China Research Space
+                </h4>
+                <p class="text-xs text-slatebody mt-1">
+                  Member, Local Organising Committee (LOC) for the Nigeria Africa-China Research Group (NiACReG) international conference.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-burgundy uppercase">11/2023 &bull; ASCON, Topo, Badagry</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-white border border-borderline text-slate-600">Methodology Training</span>
+                </div>
+                <h4 class="font-serif font-semibold text-base text-oxford mt-1">
+                  Research Methodology Clinic: Social Science Research in Digital Age
+                </h4>
+                <p class="text-xs text-slatebody mt-1">
+                  Completed intensive 3-day academic research methodology clinic and coordinated event media coverage.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-burgundy uppercase">07/2021 &bull; Lagos State University</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded bg-white border border-borderline text-slate-600">Local Organising Committee</span>
+                </div>
+                <h4 class="font-serif font-semibold text-base text-oxford mt-1">
+                  Micro Dynamics of Political Violence and Armed Conflicts in Nigeria
+                </h4>
+                <p class="text-xs text-slatebody mt-1">
+                  Member, LOC for the CORN West Africa Catalyst Regional Workshop sponsored by the University of Edinburgh.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column (5 cols): Networks & Technical Toolkit -->
+          <div class="lg:col-span-5 space-y-8 reveal">
+
+            <!-- Scholarly Networks -->
+            <div>
+              <h3 class="font-serif font-bold text-lg text-oxford pb-2 border-b border-borderline mb-4">
+                Scholarly Networks &amp; Memberships
+              </h3>
+              <ul class="space-y-3 text-sm">
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-lg bg-canvas border border-borderline">
+                  <span class="font-medium text-oxford">African Network of Critical Security Scholars (ANeCS)</span>
+                  <span class="shrink-0 text-xs font-semibold text-steel">2026–Present</span>
+                </li>
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-lg bg-canvas border border-borderline">
+                  <span class="font-medium text-oxford">Lagos Studies Association</span>
+                  <span class="shrink-0 text-xs font-semibold text-steel">2026–Present</span>
+                </li>
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-lg bg-canvas border border-borderline">
+                  <span class="font-medium text-oxford">Junior Chamber International (JCI) Lagos Mainland</span>
+                  <span class="shrink-0 text-xs font-semibold text-steel">2025–Present</span>
+                </li>
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-lg bg-canvas border border-borderline">
+                  <span class="font-medium text-oxford">Alumni, NAPSS-LASU</span>
+                  <span class="shrink-0 text-xs font-semibold text-steel">2024–Present</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Technical & Research Toolkit -->
+            <div>
+              <h3 class="font-serif font-bold text-lg text-oxford pb-2 border-b border-borderline mb-4">
+                Technical &amp; Research Toolkit
+              </h3>
+              <div class="space-y-4">
+                <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                  <p class="text-xs font-semibold uppercase tracking-wider text-burgundy mb-2">Programming &amp; Data Science</p>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">Python (NumPy, Pandas, NLTK, Matplotlib, scikit-learn, TensorFlow)</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">R / R-Studio / R-Instat</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">SQL</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">Microsoft Excel</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">Power BI</span>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                  <p class="text-xs font-semibold uppercase tracking-wider text-burgundy mb-2">Research &amp; Intelligence</p>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">Basic OSINT</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">Quantitative &amp; Qualitative Research</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">Comparative Policy Analysis</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline text-xs text-oxford font-medium">Early-Warning Data Analysis</span>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-canvas border border-borderline">
+                  <p class="text-xs font-semibold uppercase tracking-wider text-burgundy mb-2">Languages</p>
+                  <div class="flex flex-wrap gap-2 text-xs font-medium text-oxford">
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline">English (Fluent)</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline">Yoruba (Native)</span>
+                    <span class="px-2.5 py-1 rounded bg-white border border-borderline">French (Elementary)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       7. CONTACT & VERIFICATION FOOTER
+  ====================================================================== -->
+  <footer id="contact" class="bg-oxford text-slate-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-slate-800">
+
+        <div class="md:col-span-6 space-y-4">
+          <p class="text-xs font-semibold tracking-widest uppercase text-rose-300">
+            Admissions &amp; Research Correspondence
+          </p>
+          <h2 class="font-serif font-bold text-2xl sm:text-3xl text-white">
+            RIDWAN OLUWADAMILARE ODEWOLE
+          </h2>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Available for IMSISS admissions and scholarship committee inquiries, academic references, and collaborative security research.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="mailto:dammyridwan80@hotmail.com"
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white text-oxford text-sm font-semibold hover:bg-slate-100 transition-colors">
+              dammyridwan80@hotmail.com
+            </a>
+            <button id="copyEmailBtn" type="button"
+                    class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-slate-800 border border-slate-700 text-white text-sm font-medium hover:bg-slate-700 transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-semibold uppercase tracking-widest text-white">Academic Profiles</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li>
+              <a href="https://www.linkedin.com/in/ridwan-odewole-a5166b330" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                LinkedIn Profile &rarr;
+              </a>
+            </li>
+            <li>
+              <a href="https://doi.org/10.5281/zenodo.22981776" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                Zenodo Research (DOI) &rarr;
+              </a>
+            </li>
+            <li>
+              <a href="https://dx.doi.org/10.2139/ssrn.6659999" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                SSRN Working Paper &rarr;
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-semibold uppercase tracking-widest text-white">Dossier Navigation</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#trajectory" class="hover:text-white transition-colors">Developmental Trajectory</a></li>
+            <li><a href="#research" class="hover:text-white transition-colors">Research &amp; Thesis</a></li>
+            <li><a href="#certificates" class="hover:text-white transition-colors">Certificates Vault (11)</a></li>
+            <li>
+              <a href="assets/cv/Ridwan_Odewole_CV.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                Download Full CV (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 RIDWAN OLUWADAMILARE ODEWOLE &bull; Academic &amp; Research Portfolio</p>
+        <p>Prepared for IMSISS Admissions &amp; Scholarship Review</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       CERTIFICATE LIGHTBOX MODAL
+  ====================================================================== -->
+  <div id="certModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-oxford/85 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-5xl max-h-[92vh] bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+
+      <!-- Close Button -->
+      <button id="closeModalBtn" type="button" aria-label="Close certificate preview"
+              class="absolute top-3 right-3 z-20 inline-flex items-center justify-center w-9 h-9 rounded-full bg-oxford/80 text-white hover:bg-burgundy transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Left: Pictorial Certificate Viewer with Zoom -->
+      <div class="lg:w-7/12 bg-slate-100 border-b lg:border-b-0 lg:border-r border-borderline flex flex-col">
+        <div class="flex items-center justify-between px-4 py-2.5 bg-white border-b border-borderline text-xs">
+          <span class="font-semibold text-oxford uppercase tracking-wide">Pictorial Evidence Preview</span>
+          <div class="flex items-center gap-2 pr-10 lg:pr-0">
+            <button id="zoomOutBtn" type="button" class="px-2.5 py-1 rounded border border-borderline text-oxford hover:bg-slate-100 font-medium">
+              &minus; Zoom
+            </button>
+            <button id="zoomInBtn" type="button" class="px-2.5 py-1 rounded border border-borderline text-oxford hover:bg-slate-100 font-medium">
+              + Zoom
+            </button>
+          </div>
+        </div>
+        <div class="flex-1 overflow-auto p-4 sm:p-6 flex items-center justify-center min-h-[260px] sm:min-h-[380px]">
+          <div id="modalVisualContainer" class="cert-zoom-target w-full flex items-center justify-center">
+            <!-- Populated dynamically with real image or formal certificate facsimile -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Metadata & Verification Panel -->
+      <div class="lg:w-5/12 p-6 sm:p-7 overflow-y-auto flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="modalCategory" class="px-2.5 py-1 rounded-md bg-burgundy/10 text-burgundy text-xs font-semibold uppercase tracking-wide"></span>
+            <span id="modalStatus" class="hidden px-2.5 py-1 rounded-md bg-amber-100 text-amber-800 text-xs font-semibold uppercase tracking-wide"></span>
+          </div>
+
+          <h3 id="modalTitle" class="font-serif font-bold text-xl sm:text-2xl text-oxford leading-snug"></h3>
+
+          <dl class="space-y-3 text-sm pt-2 border-t border-borderline">
+            <div>
+              <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Issuing Institution</dt>
+              <dd id="modalIssuer" class="font-medium text-oxford mt-0.5"></dd>
+            </div>
+            <div>
+              <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Date Issued</dt>
+              <dd id="modalDate" class="font-medium text-oxford mt-0.5"></dd>
+            </div>
+            <div id="modalIdRow" class="hidden">
+              <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Certificate / Verification ID</dt>
+              <dd id="modalCertId" class="font-mono text-xs bg-slate-100 text-oxford px-2.5 py-1.5 rounded mt-1 inline-block border border-borderline"></dd>
+            </div>
+            <div>
+              <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">Key Competencies &amp; Notes</dt>
+              <dd id="modalNotes" class="text-slatebody mt-1 leading-relaxed"></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="pt-4 border-t border-borderline space-y-3">
+          <a id="modalVerifyLink" href="#" target="_blank" rel="noopener noreferrer"
+             class="hidden w-full items-center justify-center gap-2 px-4 py-3 rounded-lg bg-steel text-white text-sm font-semibold hover:bg-blue-800 transition-colors">
+            Verify Credential Online
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+          <p id="modalVerifyNote" class="text-xs text-slate-500">
+            Official verification URL / QR / signatory details are printed directly on the pictured certificate.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification (replaces alert()) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-lg bg-oxford text-white text-sm font-medium shadow-xl border border-slate-700">
+    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+  <!-- =====================================================================
+       DATA-DRIVEN JAVASCRIPT
+  ====================================================================== -->
+  <script>
+    /**
+     * CERTIFICATES DATA ARRAY
+     * -----------------------------------------------------------------------
+     * To add a new certificate or update a filename before deploying to Netlify:
+     * 1. Place the scanned .jpg/.png image inside `assets/certificates/`
+     * 2. Ensure the `image` property below matches your exact filename.
+     * 3. Strictly excludes NYSC certificate to protect personal DOB/serial data.
+     */
+    const CERTIFICATES = [
+      {
+        id: 'turku-china',
+        title: 'Introduction to Chinese Politics and Society (3 ECTS)',
+        issuer: 'University of Turku, Finland (EU Horizon ReConnect China)',
+        date: 'May 10, 2024',
+        category: 'Security & Policy',
+        certId: 'ET6EyfNtiC',
+        verifyUrl: 'https://digicampus.fi/mod/customcert/verify_certificate.php?contextid=1919716',
+        image: 'assets/certificates/turku-china-politics.jpg',
+        notes: 'Credit-bearing European university course (3 ECTS, ca. 80 study hours) across 6 thematic modules covering the Party-State political system, policy planning and implementation, population issues, digitalization, and civil society.'
+      },
+      {
+        id: 'erasmus-security',
+        title: 'International Security Management',
+        issuer: 'Erasmus University Rotterdam (Coursera)',
+        date: '2026',
+        category: 'Security & Policy',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/erasmus-international-security.jpg',
+        notes: 'Foundational and applied frameworks in international security governance, threat assessment, and risk management. Official Coursera verification link is printed directly on the certificate.'
+      },
+      {
+        id: 'leiden-ihl',
+        title: 'International Humanitarian Law in Theory and Practice',
+        issuer: 'Universiteit Leiden (Coursera)',
+        date: '2026',
+        category: 'Security & Policy',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/leiden-ihl.jpg',
+        notes: 'Legal frameworks governing armed conflict, civilian protection, and compliance in contemporary security operations. Official Coursera verification link is printed directly on the certificate.'
+      },
+      {
+        id: 'london-diplomacy',
+        title: 'Global Diplomacy: the United Nations in the World',
+        issuer: 'University of London (Coursera)',
+        date: '2026',
+        category: 'Security & Policy',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/london-global-diplomacy.jpg',
+        notes: 'Multilateral diplomacy, UN security architecture, and international peacebuilding mechanisms. Official Coursera verification link is printed directly on the certificate.'
+      },
+      {
+        id: 'ts-academy-ds',
+        title: 'Data Science (3-Month Training Programme)',
+        issuer: 'TS Academy',
+        date: 'October 30, 2026',
+        category: 'Data & Analytics',
+        certId: 'TS6GXGDEDGYX2B',
+        verifyUrl: '',
+        image: 'assets/certificates/ts-academy-data-science.jpg',
+        notes: 'Intensive 3-month applied Data Science training programme covering Python data processing, statistical modeling, and machine learning workflows.'
+      },
+      {
+        id: 'ngc-analytics',
+        title: 'Advanced Data Analytics with Microsoft Excel and Power BI',
+        issuer: 'NGC Intelligence Hub',
+        date: 'December 5, 2025',
+        category: 'Data & Analytics',
+        certId: 'NIH-DA/202508/01682',
+        verifyUrl: '',
+        image: 'assets/certificates/ngc-data-analytics.jpg',
+        notes: 'Certificate of Competence in advanced analytical modeling, dashboard design, and executive data visualization using Microsoft Excel and Power BI.'
+      },
+      {
+        id: 'napss-welfare',
+        title: 'Certificate of Office — 32nd Welfare Director',
+        issuer: 'NAPSS-LASU Student Executive Council',
+        date: '2021/2022 Session',
+        category: 'Leadership & Governance',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/napss-welfare-director.jpg',
+        notes: 'Signed by HOD Dr. Paul Thovoethin & 32nd IEC. Negotiated faculty welfare resolutions advancing equitable access to academic resources for 200+ indigent students.'
+      },
+      {
+        id: 'napss-parliament',
+        title: 'Certificate of Service — Honourable Member, 33rd Parliament',
+        issuer: 'NAPSS-LASU Student Legislative Council',
+        date: '2022/2023 Session',
+        category: 'Leadership & Governance',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/napss-honourable-member.jpg',
+        notes: 'Elected parliamentary representative for 200+ students, participating in student legislative reforms and regulatory policy drafting.'
+      },
+      {
+        id: 'napss-rectitudinous',
+        title: 'Certificate of Rectitudinous Services — 33rd NAPSS-LASU SLC',
+        issuer: 'NAPSS-LASU Student Legislative Council',
+        date: 'February 5, 2024',
+        category: 'Leadership & Governance',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/napss-rectitudinous-service.jpg',
+        notes: 'Awarded by the Speaker and Clerk of the 33rd NAPSS-LASU Student Legislative Council for diligent labour, dedication, and exemplary legislative service.'
+      },
+      {
+        id: 'nbc-youth',
+        title: 'Youth Empowered Program (Certificate of Participation)',
+        issuer: 'Nigerian Bottling Company (Coca-Cola Hellenic Group)',
+        date: '2023',
+        category: 'Leadership & Governance',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/nbc-youth-empowered.jpg',
+        notes: 'Youth leadership, career readiness, and professional empowerment programme organized by Nigerian Bottling Company Ltd.'
+      },
+      {
+        id: 'umich-policy',
+        title: 'Assisting Public Sector Decision Makers with Policy Analysis',
+        issuer: 'University of Michigan (Coursera)',
+        date: 'In Progress (2026)',
+        category: 'Ongoing',
+        status: 'In Progress',
+        certId: '',
+        verifyUrl: '',
+        image: 'assets/certificates/umich-policy-analysis.jpg',
+        notes: 'Ongoing policy analysis coursework focused on structured policy briefs, evidence-based decision frameworks, and public-sector evaluation.'
+      }
+    ];
+
+    const CATEGORIES = [
+      'All',
+      'Security & Policy',
+      'Data & Analytics',
+      'Leadership & Governance',
+      'Ongoing'
+    ];
+
+    let activeCategory = 'All';
+    let currentZoom = 1;
+
+    /**
+     * Generates a formal academic certificate facsimile HTML block
+     * used as a graceful fallback whenever the local scan image is not yet present.
+     */
+    function buildCertificateFacsimile(cert, isLarge = false) {
+      const padding = isLarge ? 'p-8 sm:p-10' : 'p-4';
+      const titleSize = isLarge ? 'text-lg sm:text-xl' : 'text-xs sm:text-sm';
+      const issuerSize = isLarge ? 'text-xs sm:text-sm' : 'text-[10px]';
+      const recipientSize = isLarge ? 'text-base sm:text-lg' : 'text-[11px]';
+
+      return `
+        <div class="w-full h-full bg-white border-4 border-double border-oxford/25 rounded-lg ${padding} flex flex-col justify-between text-center select-none relative overflow-hidden">
+          <div class="absolute inset-1.5 border border-burgundy/20 pointer-events-none rounded"></div>
+          <div class="relative z-10">
+            <p class="${issuerSize} font-semibold uppercase tracking-widest text-burgundy">
+              ${cert.issuer}
+            </p>
+            <div class="w-10 h-0.5 bg-oxford/20 mx-auto my-2"></div>
+            <p class="text-[9px] uppercase tracking-widest text-slate-400">Certificate of Achievement</p>
+          </div>
+          <div class="relative z-10 my-2">
+            <p class="font-serif font-bold ${titleSize} text-oxford leading-snug line-clamp-2">
+              ${cert.title}
+            </p>
+            <p class="${recipientSize} font-serif italic text-slate-600 mt-1.5">
+              RIDWAN OLUWADAMILARE ODEWOLE
+            </p>
+          </div>
+          <div class="relative z-10 flex items-center justify-between text-[10px] text-slate-500 pt-2 border-t border-slate-100">
+            <span>${cert.date}</span>
+            <span class="font-mono text-oxford/80">${cert.certId ? 'ID: ' + cert.certId : cert.category}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * Renders the category filter pills with exact counts.
+     */
+    function renderFilters() {
+      const filterBar = document.getElementById('certFilterBar');
+      filterBar.innerHTML = '';
+
+      CATEGORIES.forEach((cat) => {
+        const count = cat === 'All'
+          ? CERTIFICATES.length
+          : CERTIFICATES.filter((c) => c.category === cat).length;
+
+        const isActive = cat === activeCategory;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        btn.className = isActive
+          ? 'px-3.5 py-2 rounded-lg text-xs font-semibold bg-oxford text-white shadow-sm transition-colors'
+          : 'px-3.5 py-2 rounded-lg text-xs font-semibold bg-white border border-borderline text-slate-600 hover:border-oxford hover:text-oxford transition-colors';
+        btn.textContent = `${cat} (${count})`;
+        btn.addEventListener('click', () => {
+          activeCategory = cat;
+          renderFilters();
+          renderCertificates();
+        });
+        filterBar.appendChild(btn);
+      });
+    }
+
+    /**
+     * Renders the interactive certificate cards grid.
+     */
+    function renderCertificates() {
+      const grid = document.getElementById('certGrid');
+      grid.innerHTML = '';
+
+      const filtered = activeCategory === 'All'
+        ? CERTIFICATES
+        : CERTIFICATES.filter((c) => c.category === activeCategory);
+
+      filtered.forEach((cert) => {
+        const card = document.createElement('article');
+        card.className = 'group bg-white rounded-xl border border-borderline overflow-hidden shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col cursor-pointer';
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `Inspect certificate: ${cert.title}`);
+
+        const statusBadge = cert.status
+          ? `<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-[10px] font-semibold uppercase tracking-wide">${cert.status}</span>`
+          : `<span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold uppercase tracking-wide">${cert.category}</span>`;
+
+        card.innerHTML = `
+          <!-- Pictorial Preview Frame -->
+          <div class="relative aspect-[16/11] bg-slate-100 border-b border-borderline overflow-hidden p-2.5 flex items-center justify-center">
+            <img
+              src="${cert.image}"
+              alt="${cert.title} — ${cert.issuer}"
+              loading="lazy"
+              class="w-full h-full object-cover rounded shadow-sm group-hover:scale-[1.02] transition-transform duration-300"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full">
+              ${buildCertificateFacsimile(cert, false)}
+            </div>
+            <div class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-md bg-oxford/85 text-white text-[11px] font-medium opacity-90 group-hover:bg-burgundy transition-colors">
+              Inspect &rarr;
+            </div>
+          </div>
+
+          <!-- Card Body -->
+          <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                ${statusBadge}
+                <span class="text-xs text-slate-500 font-medium">${cert.date}</span>
+              </div>
+              <h3 class="font-serif font-bold text-base text-oxford leading-snug group-hover:text-burgundy transition-colors">
+                ${cert.title}
+              </h3>
+              <p class="text-xs font-medium text-steel mt-1.5">
+                ${cert.issuer}
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-borderline flex items-center justify-between text-xs">
+              <span class="text-slate-500 truncate max-w-[65%]">
+                ${cert.certId ? 'ID: ' + cert.certId : 'Verified Credential'}
+              </span>
+              <span class="font-semibold text-oxford group-hover:text-burgundy">
+                Full View
+              </span>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener('click', () => openCertModal(cert));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openCertModal(cert);
+          }
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    /**
+     * Opens the Certificate Lightbox Modal.
+     */
+    function openCertModal(cert) {
+      const modal = document.getElementById('certModal');
+      const visualContainer = document.getElementById('modalVisualContainer');
+
+      // Reset zoom
+      currentZoom = 1;
+      visualContainer.style.transform = 'scale(1)';
+
+      // Populate visual container with real image + graceful full-scale facsimile fallback
+      visualContainer.innerHTML = `
+        <img
+          src="${cert.image}"
+          alt="${cert.title}"
+          class="max-w-full max-h-[65vh] rounded-lg shadow-md border border-borderline object-contain"
+          onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+        />
+        <div class="hidden w-full max-w-lg aspect-[16/11]">
+          ${buildCertificateFacsimile(cert, true)}
+        </div>
+      `;
+
+      // Populate metadata
+      document.getElementById('modalCategory').textContent = cert.category;
+      const statusEl = document.getElementById('modalStatus');
+      if (cert.status) {
+        statusEl.textContent = cert.status;
+        statusEl.classList.remove('hidden');
+      } else {
+        statusEl.classList.add('hidden');
+      }
+
+      document.getElementById('modalTitle').textContent = cert.title;
+      document.getElementById('modalIssuer').textContent = cert.issuer;
+      document.getElementById('modalDate').textContent = cert.date;
+      document.getElementById('modalNotes').textContent = cert.notes;
+
+      const idRow = document.getElementById('modalIdRow');
+      if (cert.certId) {
+        document.getElementById('modalCertId').textContent = cert.certId;
+        idRow.classList.remove('hidden');
+      } else {
+        idRow.classList.add('hidden');
+      }
+
+      const verifyLink = document.getElementById('modalVerifyLink');
+      const verifyNote = document.getElementById('modalVerifyNote');
+      if (cert.verifyUrl) {
+        verifyLink.href = cert.verifyUrl;
+        verifyLink.classList.remove('hidden');
+        verifyLink.classList.add('inline-flex');
+        verifyNote.textContent = 'Click above to verify this credential directly on the issuing university portal.';
+      } else {
+        verifyLink.classList.add('hidden');
+        verifyLink.classList.remove('inline-flex');
+        verifyNote.textContent = 'Official verification URL / certificate ID / signatory details are printed directly on the pictured certificate.';
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    /**
+     * Closes the Certificate Lightbox Modal.
+     */
+    function closeCertModal() {
+      const modal = document.getElementById('certModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    /**
+     * Displays a brief toast notification.
+     */
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    /**
+     * Copies text to clipboard safely inside iframes and browsers.
+     */
+    function copyTextToClipboard(text) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'absolute';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('Email address copied: ' + text);
+      } catch (err) {
+        showToast('Email: ' + text);
+      }
+    }
+
+    // Initialize UI on DOM ready
+    document.addEventListener('DOMContentLoaded', () => {
+      renderFilters();
+      renderCertificates();
+
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const iconOpen = document.getElementById('menuIconOpen');
+      const iconClose = document.getElementById('menuIconClose');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden');
+        iconClose.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Modal controls
+      document.getElementById('closeModalBtn').addEventListener('click', closeCertModal);
+      document.getElementById('certModal').addEventListener('click', (e) => {
+        if (e.target.id === 'certModal') closeCertModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeCertModal();
+      });
+
+      // Zoom controls
+      document.getElementById('zoomInBtn').addEventListener('click', () => {
+        currentZoom = Math.min(2, +(currentZoom + 0.25).toFixed(2));
+        document.getElementById('modalVisualContainer').style.transform = `scale(${currentZoom})`;
+      });
+      document.getElementById('zoomOutBtn').addEventListener('click', () => {
+        currentZoom = Math.max(1, +(currentZoom - 0.25).toFixed(2));
+        document.getElementById('modalVisualContainer').style.transform = `scale(${currentZoom})`;
+      });
+
+      // Copy Email button
+      document.getElementById('copyEmailBtn').addEventListener('click', () => {
+        copyTextToClipboard('dammyridwan80@hotmail.com');
+      });
+
+      // Subtle scroll-reveal observer
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+      } else {
+        document.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'));
+      }
+    });
+  </script>
+</body>
+</html>
